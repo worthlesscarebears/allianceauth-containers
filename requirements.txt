@@ -26,7 +26,7 @@ aa-package-monitor ==3.0.2
 
 # https://pypi.org/project/allianceauth-blacklist/
 allianceauth-blacklist ==0.2.1
-
+54bdcac8e94d9a3dc132628b5f8da94346b274e5
 # https://pypi.org/project/allianceauth-discordbot/
 allianceauth-discordbot ==5.0.1
 
@@ -60,7 +60,7 @@ cmStructureRegistry ==1.1.0
 cmShoppingList ==0.50
 
 # https://pypi.org/project/allianceauth-georgeforge/
-allianceauth-georgeforge[discord,webhook] ==0.8.3
+allianceauth-georgeforge[discord,webhook] ==0.9.1
 
 # GeorgeForge ContractManager
 allianceauth-gf-conman @ git+https://github.com/worthlesscarebears/gf_conman@3804e87cb2619d3028ee756e2f3da54cf07281f8
@@ -70,16 +70,8 @@ django-eveonline-sde ==1.0.0
 # https://pypi.org/project/sentry-sdk/
 sentry-sdk ==2.75.0
 
-# https://github.com/Solar-Helix-Independent-Transport/allianceauth-prom-client/
-# not aav5 compat
-#prometheus-redis-client == 0.6.0
-#flask == 3.1.3
-#allianceauth-prometheus-exporter @ git+https://github.com/Solar-Helix-Independent-Transport/allianceauth-prom-client.git@bcb18cf68a90aea98e743e14345669b6f13adad9
-
 # https://pypi.org/project/aa-buybackprogram/
-# aa-buybackprogram == 2.3.3
-# If downgrading please go back to 0017 or stuff is going to be whack
-aa-buybackprogram @ git+https://github.com/worthlesscarebears/allianceauth-buyback-program.git@a12fb76390a3e7581a2a5fc924065c0bbf2fb28b
+aa-buybackprogram @ git+https://github.com/worthlesscarebears/allianceauth-buyback-program.git@54bdcac8e94d9a3dc132628b5f8da94346b274e5
 
 # https://pypi.org/project/aa-moonregistry/0.1.0/
 aa-moonregistry==0.5.0
