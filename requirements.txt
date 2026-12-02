@@ -26,7 +26,7 @@ aa-package-monitor ==3.0.2
 
 # https://pypi.org/project/allianceauth-blacklist/
 allianceauth-blacklist ==0.2.1
-54bdcac8e94d9a3dc132628b5f8da94346b274e5
+
 # https://pypi.org/project/allianceauth-discordbot/
 allianceauth-discordbot ==5.0.1
 
