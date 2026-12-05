@@ -1,11 +1,23 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended",
-    "helpers:pinGitHubActionDigests",
-    ":configMigration",
-    "abandonments:recommended", 
-    ":disableRateLimiting",
-    ":disableDependencyDashboard"
+    "local>worthlesscarebears/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "Require manual merge for requirements.txt and container base image updates",
+      "matchManagers": [
+        "pip_requirements",
+        "dockerfile"
+      ],
+      "automerge": false
+    },
+    {
+      "description": "Disable minimumReleaseAge for Docker registries that do not expose release timestamps",
+      "matchDatasources": [
+        "docker"
+      ],
+      "minimumReleaseAge": null
+    }
   ]
 }
