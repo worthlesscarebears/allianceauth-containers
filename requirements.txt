@@ -68,7 +68,7 @@ allianceauth-gf-conman @ git+https://github.com/worthlesscarebears/gf_conman@380
 django-eveonline-sde ==1.0.0
 
 # https://pypi.org/project/sentry-sdk/
-sentry-sdk ==2.75.0
+sentry-sdk ==2.77.0
 
 # https://pypi.org/project/aa-buybackprogram/
 aa-buybackprogram @ git+https://github.com/worthlesscarebears/allianceauth-buyback-program.git@b1e5b5e4e376319853d64d0c8c8e6a9b886b52ca
