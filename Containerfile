@@ -1,4 +1,4 @@
-FROM registry.gitlab.com/allianceauth/allianceauth/auth:v5.6.0@sha256:a93f64860866e6e960e94bdbc1496d414467edac83f6edc2d8f19ef2e9911c89
+FROM registry.gitlab.com/allianceauth/allianceauth/auth:v5.7.1@sha256:b2982351b30a6e7e996df9a4c8d026cf364b8d915848cae84231a9fc7177d5b0
 WORKDIR ${AUTH_HOME}
 
 COPY requirements.txt requirements.txt
