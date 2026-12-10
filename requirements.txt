@@ -2,7 +2,7 @@
 allianceauth-corptools ==3.5.1
 
 # https://pypi.org/project/aa-esi-status/
-aa-esi-status ==4.3.1
+aa-esi-status ==4.4.0
 
 # https://pypi.org/project/aa-top/
 aa-top ==2.2.0
