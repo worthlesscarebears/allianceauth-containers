@@ -58,7 +58,7 @@ cmShoppingList ==0.60
 allianceauth-georgeforge[discord,webhook] ==0.10.4
 
 # GeorgeForge ContractManager
-allianceauth-gf-conman @ git+https://github.com/worthlesscarebears/gf_conman@3804e87cb2619d3028ee756e2f3da54cf07281f8
+allianceauth-gf-conman @ git+https://github.com/worthlesscarebears/gf_conman@72f3abf3a633129a77251c5cff6bd5fae9875137
 
 django-eveonline-sde ==2.0.0
 
